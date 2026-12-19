@@ -18,7 +18,7 @@ Madison, WI 53706, USA
 
 **Office:** 6588 Morgridge Hall (the new CS building!)
 
-**Office Hour:** Fall 2026 - Wednesday 2:00-3:00, except Oct 7 and Nov 11
+**Office Hour:** Spring 2027 - By Appointment (send email)
 {{< /leftpic >}}
 
 {{<narrownav>}}
@@ -29,7 +29,7 @@ I have been recognized as the David DeWitt Professor of Computer Sciences, an AC
 
 A brief [biography]({{< relref "bio" >}}) will tell you how I got here. You can see a reasonably current [CV]({{< assetlink "pdf/CV.pdf" >}}), but you probably are looking for [papers](https://graphics.cs.wisc.edu/Papers/?author=Gleicher), [talks]({{< relref "talks" >}}), [videos]({{< relref "video" >}}) or [advice]({{< relref "pages/Advice" >}}).
 
-**Teaching:** Fall 2026: CS765 Data Visualization
+**Teaching:** Spring 2027: Working on Curriculum Development
 
 I have some pages with various [Advice]({{< relref "pages/Advice" >}}) I generally give to students. This includes the format for [status reports]({{< relref "pages/Advice/statusreports" >}}), what I'd like to see in [Prelims and Theses]({{< relref "pages/Advice/prelimsandthesis.md" >}}), my [grad school FAQ]({{< relref "gradschoolfaq" >}}), or my [advice on how to give a talk]({{< relref "pages/Advice/talks.md" >}}).
 
